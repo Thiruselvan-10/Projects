@@ -65,21 +65,6 @@ let score= JSON.parse(localStorage.getItem('score'))||{
     `Wins:${score.Win}, Losses:${score.Lose}, Tie:${score.Draw}`;
         localStorage.removeItem('score');
         };
-
-      
-
-
-
-
-
-
-
-
-
-
-
-
-    
    /* function scoretemp(){
       let results=gamePlay();
       if(results==='Draw'){
